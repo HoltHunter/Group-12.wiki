@@ -6,6 +6,7 @@
 
 - Created the group project on GitHub.
 - Input each team member's contact information and availability.
+- Draft ideas for languages/techniques/frameworks to use for the project.
 - Decided on a time for our first MS Teams meeting.
 
 # August 31, 2022
@@ -47,10 +48,10 @@ Are We expected to make up an issue this sprint?
 - Decided to finalize repo tasks on Thursday's meeting as a team (create issues, reference commits with issue numbers, and complete the pull requests with reviews.
 - Determined what questions will need to be addressed by the TA in order to provide the final draft of the SRS document.
 
-## B. Questions for TA
+## B. Questions for TA.
 
 - Wording for editing the timeline. Does this mean write/edit a post before it is saved or modify the post after it has been saved to the timeline?
 - Is the SRS document a template/guide or is every section require specific input for full credit?
-    - 4.3 Security Requirments (Do we need to add any outside of the project document, such as hashing passwords)
+    - 4.3 Security Requirements (Do we need to add any outside of the project document, such as hashing passwords)
     - 4.4 Software Quality Attributes
     - 5 Other Requirements
