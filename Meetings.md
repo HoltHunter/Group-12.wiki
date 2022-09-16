@@ -1,4 +1,4 @@
-# August 25, 2022 (Meeting 1)
+# August 25, 2022 (Meeting 1) - Roughly 30 mins
 
 ## A. Established team lead and team roles.
 
@@ -10,7 +10,7 @@
 - Decided on a time for our first MS Teams meeting.
 
 
-# August 31, 2022 (Meeting 2)
+# August 31, 2022 (Meeting 2) - Roughly 1 hr
 
 ## A. Established a regular meeting time.
 
@@ -37,7 +37,7 @@ Are We expected to make up an issue this sprint?
 - Task breakdown in Rubric states --> "Referenced with Issues The commits should be referenced with issue numbers"
 
 
-# September 5, 2022 (Meeting 3)
+# September 5, 2022 (Meeting 3) - Roughly 2 hrs
 
 ## A. Topics Discussed
 
@@ -57,7 +57,7 @@ Are We expected to make up an issue this sprint?
     - 5 Other Requirements
 
 
-# September 12, 2022 (Meeting 4)
+# September 12, 2022 (Meeting 4) - Roughly 30 mins
 
 ## A. Topics Discussed
 
