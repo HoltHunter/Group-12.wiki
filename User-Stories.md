@@ -53,3 +53,23 @@ As a user, I want to see a list of friends on my dashboard in order to navigate 
 Priority: High
 Risks: The main risk is seeing non-friends on the dashboard. The secondary risk is being able to access a non-friend's page.
 Points: 1
+
+#### 9 - Like Status
+As a user, I want to like my friend's status.
+
+Priority: Low
+Risks: The main risk is the "like" data not being saved.
+Points: 1
+
+#### 10 - Comment on Status
+As a user, I want to comment on my friend's status.
+
+Priority: Low
+Risks: The main risk is the "comment" data not being saved correctly.
+Points: 2
+
+#### 11 - Share Status
+As a user, I want to share my friend's status to my timeline.
+
+Priority: Low
+Risks: This functionality can prove to be a bit on the complex side, so there's risk that it will take too much time to develop compared to other features. The complexity points are in how to save and retrieve the data. For example, if a status is `status_id|user_id|content|date_created`, then a shared status needs to preserve that data through the share. The shared status would, naively, be `status_id|sharing_user_id|shared_status_id|creator_user_id|content|date_created|date_shared`. This story will present very real issues with db design, for both create and retrieve. We can assume edit is not an available action.
