@@ -77,7 +77,7 @@ Are We expected to make up an issue this sprint?
 - GitHub.
     - Sprint 2 milestone, do we need to add issues as the assignment is not yet posted?
 
-# September 30, 2022 (Meeting 5) - Roughly 30 mins
+# September 22, 2022 (Meeting 5) - Roughly 30 mins
 
 ## A. Topics Discussed
 
@@ -87,10 +87,19 @@ Are We expected to make up an issue this sprint?
 ## B. Questions for TA.
 
 - Can we have an example of the Class Diagram & Sequence Diagram? 
+https://msstate.webex.com/msstate-en/url.php?frompanel=false&gourl=https%3A%2F%2Fapp.diagrams.net
+
 - Pertaining to point done enough work... Is this pertaining to the System features out of the list yall originally provided?
+      - YES
+
 - What is considered task breakdown? 
+    -  List out task. 
+
 - Can u elaborate on the documenting summary in corresponding github issues. 
+    - Only on code base. 
+
 - Testing/validation --> Can u go into this a little more? 
+     - Just have the service where we could add them Use GITHUB ID to create an account in one of these.  Make sure we grant permission from GITHUB to this to allow permissions.  Go to settings-->Integrations-->applications-->Authorize it.  --> https://msstate.webex.com/msstate-en/url.php?frompanel=false&gourl=https%3A%2F%2Fcircleci.com https://msstate.webex.com/msstate-en/url.php?frompanel=false&gourl=https%3A%2F%2Fapp.travis-ci.com
 
 
 
