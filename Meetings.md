@@ -76,3 +76,27 @@ Are We expected to make up an issue this sprint?
     - Other sections that may be unclear.
 - GitHub.
     - Sprint 2 milestone, do we need to add issues as the assignment is not yet posted?
+
+# September 30, 2022 (Meeting 5) - Roughly 30 mins
+
+## A. Topics Discussed
+
+- The Sprint 2 Rubric.  
+- proposed 2 features covered be 3.1 & 3.3
+
+## B. Questions for TA.
+
+- Can we have an example of the Class Diagram & Sequence Diagram? 
+- Pertaining to point done enough work... Is this pertaining to the System features out of the list yall originally provided?
+- What is considered task breakdown? 
+- Can u elaborate on the documenting summary in corresponding github issues. 
+- Testing/validation --> Can u go into this a little more? 
+
+
+
+ 
+
+
+ 
+
+
