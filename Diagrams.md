@@ -1,5 +1,6 @@
 # Class Diagram
 
+![CSE 6214 Database Design](https://user-images.githubusercontent.com/92886856/194422272-8eadd900-0fff-413b-9dae-cced2ffdfa14.png)
 
 
 # Sequence Diagrams
