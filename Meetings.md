@@ -101,6 +101,33 @@ https://msstate.webex.com/msstate-en/url.php?frompanel=false&gourl=https%3A%2F%2
 - Testing/validation --> Can u go into this a little more? 
      - Just have the service where we could add them Use GITHUB ID to create an account in one of these.  Make sure we grant permission from GITHUB to this to allow permissions.  Go to settings-->Integrations-->applications-->Authorize it.  --> https://msstate.webex.com/msstate-en/url.php?frompanel=false&gourl=https%3A%2F%2Fcircleci.com https://msstate.webex.com/msstate-en/url.php?frompanel=false&gourl=https%3A%2F%2Fapp.travis-ci.com
 
+# September 24, 2022 (Meeting 6) - Roughly 1 hr
+
+## A. Topics Discussed
+
+- Went over the Sprint 2 objectives and broke down how to accomplish each task.
+- Created Issues for each User Story that needed to be completed for this Sprint
+- Went over strengths of team and assigned User Stories accordingly. 
+- Discussed how to set up the Database.  
+
+
+
+# September 27, 2022 (Meeting 7) - ASYNC Meeting Roughly 3 hrs of constant group messaging . 
+
+## A. Topics Discussed
+
+- Docker Container
+- How DB would integrate with other code. 
+- Working on the Login Code
+
+# October 2, 2022 (Meeting 8) - Roughly 90 mins. 
+
+## A. Topics Discussed
+
+- Class Diagram Created
+- Worked on the creation of Database. 
+- Worked on the Login Functionality. 
+
 
 
  
