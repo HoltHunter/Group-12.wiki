@@ -5,13 +5,14 @@
 
 # Sequence Diagrams
 ### User Story 1 - Login Sequence Diagram
-![Login Sequence Diagram](https://user-images.githubusercontent.com/112136690/194418070-91c79b40-1d53-46e9-a715-eedb041a5108.jpg)
+![image](https://user-images.githubusercontent.com/112136690/194688381-5cc58875-4596-48e7-ab63-ecaec15dc0cb.png)
 
 ### User Story 5 - Search Sequence Diagram
 ![image](https://user-images.githubusercontent.com/112136690/194674026-fe70deaa-ffe8-478d-95cf-6e70bd459d3d.png)
 
 ### User Story 6 - Friend Request (Send) Sequence Diagram
-![image](https://user-images.githubusercontent.com/112136690/194675286-7b09c54f-d4fb-4586-9026-504753d5b755.png)
+![image](https://user-images.githubusercontent.com/112136690/194688210-2087e318-c9b9-47c6-aa7f-fffb5a596fb4.png)
+
 
 ### User Story 7 - Accept Request Sequence Diagram
 ![image](https://user-images.githubusercontent.com/112136690/194675200-a26b35ed-e89b-46b7-9e3f-6bde452cc35d.png)
