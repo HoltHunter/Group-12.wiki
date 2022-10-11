@@ -128,8 +128,24 @@ https://msstate.webex.com/msstate-en/url.php?frompanel=false&gourl=https%3A%2F%2
 - Worked on the creation of Database. 
 - Worked on the Login Functionality. 
 
+# October 11, 2022 (Meeting 9) - Roughly 2 hrs. 
+
+## A. Topics Discussed
+
+### Sprint Review
+*  Updating architecture to accommodate new user stories.
+* Set up & went over calls to store info. 
+### Sprint Retrospective 
+* How to write components better
+### Sprint Planning
+- discussed User Stories pertaining to Posting.
+    -  Set up & went over calls to store info. 
 
 
+
+## B. Questions to TA
+- 
+- 
  
 
 
