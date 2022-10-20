@@ -144,8 +144,18 @@ https://msstate.webex.com/msstate-en/url.php?frompanel=false&gourl=https%3A%2F%2
 
 
 ## B. Questions to TA
-- 
-- 
+
+# October 19, 2022 (Meeting 10) - Roughly 1 hrs and half. 
+
+## A. Topics Discussed
+
+* Reviewed everyone's work for the week 
+* Code Review 
+* Assigned task
+
+## B. Questions to TA
+- Does share mean copy to clipboard to hotlink or embedd the post inside my own post.  Facebook vs copy link in groupmessage. 
+- The req document does not mention profile images or icons.  --> Icons a requirement. 
  
 
 
