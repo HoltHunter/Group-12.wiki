@@ -5,31 +5,115 @@
 
 Server listening on port 8081
 
+✔ Should create a new user.
+Expected input: ({"firstName":"Tony","lastName":"Stark","username":"tony@stark.com","password":"ironman"})
+Expected Output:
+HTTP status = 200 OK
+Produced Output:
+HTTP status = 200 OK
+
+✔ Should create a new user.
+Expected input: ({"firstName":"Steve","lastName":"Rogers","username":"steve@rogers.com","password":"captainamerica"})
+Expected Output:
+HTTP status = 200 OK
+Produced Output:
+HTTP status = 200 OK
+
   ✔ Should create a new user.
-  ✔ Should create a new user.
-  ✔ Should create a new user.
-  Login (API)
-    ✔ Should login.
-    ✔ Should logout.
+  Expected input: ({"firstName":"Thor","lastName":"Odinson","username":"thor@odinson.com","password":"strongestavenger"})
+Expected Output:
+HTTP status = 200 OK
+Produced Output:
+HTTP status = 200 OK
+
+Login (API)
+✔ Should login.
+Expected input: ({"username":"tony@stark.com","password":"ironman"})
+Expected Output:
+HTTP status = 200 OK
+Produced Output:
+HTTP status = 200 OK
+
+✔ Should logout.
+Expected input: ({})
+Expected Output:
+HTTP status = 200 OK
+Produced Output:
+HTTP status = 200 OK
+
 
   Search for Users
-    ✔ Should return a list of users.
+✔ Should return a list of users.
+Expected input: ({ userId: 1 })
+Expected Output:
+HTTP status = 200 OK
+Produced Output:
+HTTP status = 200 OK
 
-  Make Friends
-    ✔ Should create a friend request
-{ request_id: 1, decision: true }
-    ✔ Should accept a friend request
-    ✔ Should create a friend request
-{ request_id: 2, decision: true }
-    ✔ Should accept a friend request
+Make Friends
+✔ Should create a friend request
+Expected input: ({ "fromId": 1, "toId": 2 })
+Expected Output:
+HTTP status = 200 OK
+Produced Output:
+HTTP status = 200 OK
 
-  Make Post & Comment
-    ✔ Should create a post
-    ✔ Should comment on the post
-    ✔ Should like the post
-    ✔ Should share a post
+✔ Should accept a friend request
+Expected input: ({ "requestId": 1, "decision": true })
+Expected Output:
+HTTP status = 200 OK
+Produced Output:
+HTTP status = 200 OK
 
-  View Posts
+✔ Should create a friend request
+Expected input: ({ "fromId": 1, "toId": 3 })
+Expected Output:
+HTTP status = 200 OK
+Produced Output:
+HTTP status = 200 OK
+
+✔ Should accept a friend request
+Expected input: ({ "request_id": 2, "decision": true })
+Expected Output:
+HTTP status = 200 OK
+Produced Output:
+HTTP status = 200 OK
+
+
+Make Post & Comment
+✔ Should create a post
+Expected input: ({ "userId": 2, "postContent": "I am Steve Rogers." })
+Expected Output:
+HTTP status = 200 OK
+Produced Output:
+HTTP status = 200 OK
+
+✔ Should comment on the post
+Expected input: ({ "userId": 1, "postId": 1, "comment": "Can you believe this guy?" })
+Expected Output:
+HTTP status = 200 OK
+Produced Output:
+HTTP status = 200 OK
+
+✔ Should like the post
+Expected input: ({ "userId": 3, "postId": 1 })
+Expected Output:
+HTTP status = 200 OK
+Produced Output:
+HTTP status = 200 OK
+
+✔ Should share a post
+Expected input: ({ "userId": 3, "postContent": "See how the mortals introduce themselves? So 
+formal.", "sharedPostId": 1 })
+Expected Output:
+HTTP status = 200 OK
+Produced Output:
+HTTP status = 200 OK
+
+
+  ✔ View posts
+  Expected input: ({ "userId": 1 })
+  Expected output:
 [
   {
     id: 2,
@@ -65,7 +149,45 @@ Server listening on port 8081
     date_modified: '2022-11-05T02:51:39.329Z'
   }
 ]
-    ✔ View posts
+Produced Outcome:
+[
+  {
+    id: 2,
+    date_created: '2022-11-05T02:51:39.331Z',
+    user_id: 3,
+    content: 'See how the mortals introduce themselves? So formal.',
+    likes_count: 0,
+    first_name: 'Thor',
+    last_name: 'Odinson',
+    liked: false,
+    shared_post_id: 1,
+    date_modified: null,
+    shared_post: {
+      id: 1,
+      date_created: '2022-11-05T02:51:39.321Z',
+      user_id: 2,
+      content: 'I am Steve Rogers.',
+      likes_count: 1,
+      first_name: 'Steve',
+      last_name: 'Rogers'
+    }
+  },
+  {
+    id: 1,
+    date_created: '2022-11-05T02:51:39.321Z',
+    user_id: 2,
+    content: 'I am Steve Rogers.',
+    likes_count: 1,
+    first_name: 'Steve',
+    last_name: 'Rogers',
+    liked: false,
+    shared_post_id: null,
+    date_modified: '2022-11-05T02:51:39.329Z'
+  }
+]
+
+✔ View post comments Expected Input: ({})
+Expected Output:
 [
   {
     post_id: 1,
@@ -76,7 +198,19 @@ Server listening on port 8081
     last_name: 'Stark'
   }
 ]
-    ✔ View post comments
+Produced Output:
+[
+  {
+    post_id: 1,
+    user_id: 1,
+    date_created: '2022-11-05T02:51:39.325Z',
+    content: 'Can you believe this guy?',
+    first_name: 'Tony',
+    last_name: 'Stark'
+  }
+]
+
+    
 
 
   16 passing (1s)
