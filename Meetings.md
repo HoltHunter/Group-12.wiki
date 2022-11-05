@@ -156,7 +156,30 @@ https://msstate.webex.com/msstate-en/url.php?frompanel=false&gourl=https%3A%2F%2
 ## B. Questions to TA
 - Does share mean copy to clipboard to hotlink or embedd the post inside my own post.  Facebook vs copy link in groupmessage. 
 - The req document does not mention profile images or icons.  --> Icons a requirement. 
- 
+
+# October 24, 2022 Asynchronous (Meeting 11) - Roughly an hr. 
+
+## A. Topics Discussed
+
+* Reviewed everyone's work for the week.
+* Discussed how to get past possible road blocks. 
+* Worked on the Test Plan. 
+
+# October 31, 2022 (Meeting 12) - Roughly an hr. 
+
+## A. Topics Discussed
+
+* Discussed servers
+* Discussed Node.
+* went over code restructure. 
+
+# November 4, 2022 (Meeting 13) - Roughly 5 hrs. 
+
+## A. Topics Discussed
+
+* Troubleshoot the User Stories still needing implementation. 
+* Wrote Acceptance Test procedures. 
+* Worked on getting Circle Ci to work correctly. 
 
 
  
