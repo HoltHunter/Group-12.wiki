@@ -134,107 +134,113 @@ Produced Output: HTTP status = 200 OK
 
   Expected output:
 
-`[`
-  `{`
-    `id: 2,`
-    `date_created: '2022-11-05T02:51:39.331Z',`
-    `user_id: 3,`
-    `content: 'See how the mortals introduce themselves? So formal.',`
-    `likes_count: 0,`
-    `first_name: 'Thor',`
-    `last_name: 'Odinson',`
-    `liked: false,`
-    `shared_post_id: 1,`
-    `date_modified: null,`
-    `shared_post: {`
-      `id: 1,`
-      `date_created: '2022-11-05T02:51:39.321Z',`
-      `user_id: 2,`
-      `content: 'I am Steve Rogers.',`
-      `likes_count: 1,`
-      `first_name: 'Steve',`
-      `last_name: 'Rogers'`
-    `}`
-  `},`
-  `{`
-    `id: 1,`
-    `date_created: '2022-11-05T02:51:39.321Z',`
-    `user_id: 2,`
-    `content: 'I am Steve Rogers.',`
-    `likes_count: 1,`
-    `first_name: 'Steve',`
-    `last_name: 'Rogers',`
-    `liked: false,`
-    `shared_post_id: null,`
-    `date_modified: '2022-11-05T02:51:39.329Z'`
-  `}`
-`]`
+`[
+  {
+    id: 2,
+    date_created: '2022-11-05T02:51:39.331Z',
+    user_id: 3,
+    content: 'See how the mortals introduce themselves? So formal.',
+    likes_count: 0,
+    first_name: 'Thor',
+    last_name: 'Odinson',
+    liked: false,
+    shared_post_id: 1,
+    date_modified: null,
+    shared_post: {
+      id: 1,
+      date_created: '2022-11-05T02:51:39.321Z',
+      user_id: 2,
+      content: 'I am Steve Rogers.',
+      likes_count: 1,
+      first_name: 'Steve',
+      last_name: 'Rogers'
+    }
+  },
+  {
+    id: 1,
+    date_created: '2022-11-05T02:51:39.321Z',
+    user_id: 2,
+    content: 'I am Steve Rogers.',
+    likes_count: 1,
+    first_name: 'Steve',
+    last_name: 'Rogers',
+    liked: false,
+    shared_post_id: null,
+    date_modified: '2022-11-05T02:51:39.329Z'
+  }
+]`
+
+
 
 Produced Outcome:
 
-`[`
-  `{`
-    `id: 2,`
-    `date_created: '2022-11-05T02:51:39.331Z',`
-    `user_id: 3,`
-    `content: 'See how the mortals introduce themselves? So formal.',`
-    `likes_count: 0,`
-    `first_name: 'Thor',`
-    `last_name: 'Odinson',`
-    `liked: false,`
-    `shared_post_id: 1,`
-    `date_modified: null,`
-    `shared_post: {`
-      `id: 1,`
-      `date_created: '2022-11-05T02:51:39.321Z',`
-      `user_id: 2,`
-      `content: 'I am Steve Rogers.',`
-      `likes_count: 1,`
-      `first_name: 'Steve',`
-      `last_name: 'Rogers'`
-    `}`
-  `},`
-  `{`
-    `id: 1,`
-    `date_created: '2022-11-05T02:51:39.321Z',`
-    `user_id: 2,`
-    `content: 'I am Steve Rogers.',`
-    `likes_count: 1,`
-    `first_name: 'Steve',`
-    `last_name: 'Rogers',`
-    `liked: false,`
-    `shared_post_id: null,`
-    `date_modified: '2022-11-05T02:51:39.329Z'`
-  `}`
-`]`
+`[
+  {
+    id: 2,
+    date_created: '2022-11-05T02:51:39.331Z',
+    user_id: 3,
+    content: 'See how the mortals introduce themselves? So formal.',
+    likes_count: 0,
+    first_name: 'Thor',
+    last_name: 'Odinson',
+    liked: false,
+    shared_post_id: 1,
+    date_modified: null,
+    shared_post: {
+      id: 1,
+      date_created: '2022-11-05T02:51:39.321Z',
+      user_id: 2,
+      content: 'I am Steve Rogers.',
+      likes_count: 1,
+      first_name: 'Steve',
+      last_name: 'Rogers'
+    }
+  },
+  {
+    id: 1,
+    date_created: '2022-11-05T02:51:39.321Z',
+    user_id: 2,
+    content: 'I am Steve Rogers.',
+    likes_count: 1,
+    first_name: 'Steve',
+    last_name: 'Rogers',
+    liked: false,
+    shared_post_id: null,
+    date_modified: '2022-11-05T02:51:39.329Z'
+  }
+]`
+
+
 
 ✔ View post comments Expected Input: ({})
 
 Expected Output:
 
-`[`
-  `{`
-    `post_id: 1,`
-    `user_id: 1,`
-    `date_created: '2022-11-05T02:51:39.325Z',`
-    `content: 'Can you believe this guy?',`
-    `first_name: 'Tony',`
-    `last_name: 'Stark'`
-  `}`
-`]`
+`[
+  {
+    post_id: 1,
+    user_id: 1,
+    date_created: '2022-11-05T02:51:39.325Z',
+    content: 'Can you believe this guy?',
+    first_name: 'Tony',
+    last_name: 'Stark'
+  }
+]`
+
 
 Produced Output:
 
-`[`
-  `{`
-    `post_id: 1,`
-    `user_id: 1,`
-    `date_created: '2022-11-05T02:51:39.325Z',`
-    `content: 'Can you believe this guy?',`
-    `first_name: 'Tony',`
-    `last_name: 'Stark'`
-  `}`
-`]`
+`[
+  {
+    post_id: 1,
+    user_id: 1,
+    date_created: '2022-11-05T02:51:39.325Z',
+    content: 'Can you believe this guy?',
+    first_name: 'Tony',
+    last_name: 'Stark'
+  }
+]`
+
 
     
 
