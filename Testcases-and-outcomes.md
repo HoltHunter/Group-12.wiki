@@ -6,112 +6,129 @@
 Server listening on port 8081
 
 ✔ Should create a new user.
+
 Expected input: ({"firstName":"Tony","lastName":"Stark","username":"tony@stark.com","password":"ironman"})
-Expected Output:
-HTTP status = 200 OK
-Produced Output:
-HTTP status = 200 OK
+
+Expected Output: HTTP status = 200 OK
+
+Produced Output: HTTP status = 200 OK
 
 ✔ Should create a new user.
 Expected input: ({"firstName":"Steve","lastName":"Rogers","username":"steve@rogers.com","password":"captainamerica"})
-Expected Output:
-HTTP status = 200 OK
-Produced Output:
-HTTP status = 200 OK
 
-  ✔ Should create a new user.
-  Expected input: ({"firstName":"Thor","lastName":"Odinson","username":"thor@odinson.com","password":"strongestavenger"})
-Expected Output:
-HTTP status = 200 OK
-Produced Output:
-HTTP status = 200 OK
+Expected Output: HTTP status = 200 OK
+
+Produced Output: HTTP status = 200 OK
+
+✔ Should create a new user.
+
+Expected input: ({"firstName":"Thor","lastName":"Odinson","username":"thor@odinson.com","password":"strongestavenger"})
+
+Expected Output: HTTP status = 200 OK
+
+Produced Output: HTTP status = 200 OK
 
 Login (API)
+
 ✔ Should login.
+
 Expected input: ({"username":"tony@stark.com","password":"ironman"})
-Expected Output:
-HTTP status = 200 OK
-Produced Output:
-HTTP status = 200 OK
+
+Expected Output: HTTP status = 200 OK
+
+Produced Output: HTTP status = 200 OK
 
 ✔ Should logout.
-Expected input: ({})
-Expected Output:
-HTTP status = 200 OK
-Produced Output:
-HTTP status = 200 OK
+* Expected input: ({})
+
+Expected Output: HTTP status = 200 OK
+
+Produced Output: HTTP status = 200 OK
 
 
-  Search for Users
+Search for Users
+
 ✔ Should return a list of users.
+
 Expected input: ({ userId: 1 })
-Expected Output:
-HTTP status = 200 OK
-Produced Output:
-HTTP status = 200 OK
+
+Expected Output: HTTP status = 200 OK
+
+Produced Output: HTTP status = 200 OK
 
 Make Friends
+
 ✔ Should create a friend request
+
 Expected input: ({ "fromId": 1, "toId": 2 })
-Expected Output:
-HTTP status = 200 OK
-Produced Output:
-HTTP status = 200 OK
+
+Expected Output: HTTP status = 200 OK
+
+Produced Output: HTTP status = 200 OK
 
 ✔ Should accept a friend request
+
 Expected input: ({ "requestId": 1, "decision": true })
-Expected Output:
-HTTP status = 200 OK
-Produced Output:
-HTTP status = 200 OK
+
+Expected Output: HTTP status = 200 OK
+
+Produced Output: HTTP status = 200 OK
 
 ✔ Should create a friend request
+
 Expected input: ({ "fromId": 1, "toId": 3 })
-Expected Output:
-HTTP status = 200 OK
-Produced Output:
-HTTP status = 200 OK
+
+Expected Output: HTTP status = 200 OK
+
+Produced Output: HTTP status = 200 OK
 
 ✔ Should accept a friend request
+
 Expected input: ({ "request_id": 2, "decision": true })
-Expected Output:
-HTTP status = 200 OK
-Produced Output:
-HTTP status = 200 OK
+
+Expected Output: HTTP status = 200 OK
+
+Produced Output: HTTP status = 200 OK
 
 
-Make Post & Comment
+Make Post & Commen
 ✔ Should create a post
+
 Expected input: ({ "userId": 2, "postContent": "I am Steve Rogers." })
-Expected Output:
-HTTP status = 200 OK
-Produced Output:
-HTTP status = 200 OK
+
+Expected Output: HTTP status = 200 OK
+
+Produced Output: HTTP status = 200 OK
+
 
 ✔ Should comment on the post
+
 Expected input: ({ "userId": 1, "postId": 1, "comment": "Can you believe this guy?" })
-Expected Output:
-HTTP status = 200 OK
-Produced Output:
-HTTP status = 200 OK
+
+Expected Output: HTTP status = 200 OK
+
+Produced Output: HTTP status = 200 OK
 
 ✔ Should like the post
+
 Expected input: ({ "userId": 3, "postId": 1 })
-Expected Output:
-HTTP status = 200 OK
-Produced Output:
-HTTP status = 200 OK
+
+Expected Output: HTTP status = 200 OK
+
+Produced Output: HTTP status = 200 OK
 
 ✔ Should share a post
+
 Expected input: ({ "userId": 3, "postContent": "See how the mortals introduce themselves? So 
 formal.", "sharedPostId": 1 })
-Expected Output:
-HTTP status = 200 OK
-Produced Output:
-HTTP status = 200 OK
+
+Expected Output: HTTP status = 200 OK
+
+Produced Output: HTTP status = 200 OK
 
 
   ✔ View posts
+
   Expected input: ({ "userId": 1 })
   Expected output:
 [
