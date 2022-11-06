@@ -13,12 +13,19 @@ Expected Output: HTTP status = 200 OK
 
 Produced Output: HTTP status = 200 OK
 
+
+
+
 ✔ Should create a new user.
+
 Expected input: ({"firstName":"Steve","lastName":"Rogers","username":"steve@rogers.com","password":"captainamerica"})
 
 Expected Output: HTTP status = 200 OK
 
 Produced Output: HTTP status = 200 OK
+
+
+
 
 ✔ Should create a new user.
 
@@ -27,6 +34,9 @@ Expected input: ({"firstName":"Thor","lastName":"Odinson","username":"thor@odins
 Expected Output: HTTP status = 200 OK
 
 Produced Output: HTTP status = 200 OK
+
+***
+
 
 Login (API)
 
@@ -38,6 +48,9 @@ Expected Output: HTTP status = 200 OK
 
 Produced Output: HTTP status = 200 OK
 
+
+
+
 ✔ Should logout.
 
 Expected input: ({})
@@ -46,6 +59,8 @@ Expected Output: HTTP status = 200 OK
 
 Produced Output: HTTP status = 200 OK
 
+
+***
 
 Search for Users
 
@@ -57,6 +72,9 @@ Expected Output: HTTP status = 200 OK
 
 Produced Output: HTTP status = 200 OK
 
+***
+
+
 Make Friends
 
 ✔ Should create a friend request
@@ -67,6 +85,7 @@ Expected Output: HTTP status = 200 OK
 
 Produced Output: HTTP status = 200 OK
 
+
 ✔ Should accept a friend request
 
 Expected input: ({ "requestId": 1, "decision": true })
@@ -75,6 +94,7 @@ Expected Output: HTTP status = 200 OK
 
 Produced Output: HTTP status = 200 OK
 
+
 ✔ Should create a friend request
 
 Expected input: ({ "fromId": 1, "toId": 3 })
@@ -82,6 +102,7 @@ Expected input: ({ "fromId": 1, "toId": 3 })
 Expected Output: HTTP status = 200 OK
 
 Produced Output: HTTP status = 200 OK
+
 
 ✔ Should accept a friend request
 
@@ -92,7 +113,10 @@ Expected Output: HTTP status = 200 OK
 Produced Output: HTTP status = 200 OK
 
 
+***
+
 Make Post & Commen
+
 ✔ Should create a post
 
 Expected input: ({ "userId": 2, "postContent": "I am Steve Rogers." })
@@ -110,6 +134,7 @@ Expected Output: HTTP status = 200 OK
 
 Produced Output: HTTP status = 200 OK
 
+
 ✔ Should like the post
 
 Expected input: ({ "userId": 3, "postId": 1 })
@@ -117,6 +142,7 @@ Expected input: ({ "userId": 3, "postId": 1 })
 Expected Output: HTTP status = 200 OK
 
 Produced Output: HTTP status = 200 OK
+
 
 ✔ Should share a post
 
