@@ -252,3 +252,32 @@ As a user, I want to share my friend's status to my timeline.
 5. Navigate to the view profile page. 
 6. Verify that you have shared a post from your friend. 
 ***
+***
+
+## 12 - Theme
+As a user, I want to be able to select viewing options. 
+
+#### Priority: Low
+
+#### Risks: ??
+
+#### Points: 4
+
+#### Acceptance Test:
+###### Precondition: 
+
+1.
+
+***
+
+## 13 - profile Icons
+As a user, I want to select a profile icon
+
+#### Priority: LOW
+
+#### Risks: ??
+
+#### Points: 3
+
+#### Acceptance Test:
+###### Precondition  
