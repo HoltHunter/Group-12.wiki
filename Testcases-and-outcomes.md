@@ -269,14 +269,9 @@ Produced Output:
 
 ***
 
-  Check User Properties
+  Check User Properties & Modify Properties
 
-{
-  id: 1,
-  username: 'tony@stark.com',
-  theme: 'classic',
-  profile_icon: 'alpha'
-}
+These 7 tests check that the profile icon & theme are modifiable by the user and are returned to the client on login, for posts, and for comments. 
 
     ✔ Correct theme for logged in user
 
