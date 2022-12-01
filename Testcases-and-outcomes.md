@@ -267,8 +267,43 @@ Produced Output:
   }
 ]`
 
+  Check User Properties
 
-    
+{
+  id: 1,
+  username: 'tony@stark.com',
+  theme: 'classic',
+  profile_icon: 'alpha'
+}
+
+    ✔ Correct theme for logged in user
+
+{
+  id: 1,
+  username: 'tony@stark.com',
+  theme: 'classic',
+  profile_icon: 'alpha'
+}
+
+    ✔ Correct icon for logged in user
+
+    ✔ Correct icon on user post
+
+    ✔ Correct icon on user comment
+
+  View Posts
+
+    ✔ View posts
+
+    ✔ View post comments
+
+  Edit user properties
+
+    ✔ Should change the icon
+
+    ✔ Should change the theme
+
+    ✔ Should change the icon and theme
 
 
-  16 passing (1s)
+  23 passing (169ms)
