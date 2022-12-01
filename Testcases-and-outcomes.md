@@ -115,7 +115,7 @@ Produced Output: HTTP status = 200 OK
 
 ***
 
-Make Post & Commen
+Make Post & Comment
 
 ✔ Should create a post
 
@@ -267,6 +267,8 @@ Produced Output:
   }
 ]`
 
+***
+
   Check User Properties
 
 {
@@ -291,11 +293,6 @@ Produced Output:
 
     ✔ Correct icon on user comment
 
-  View Posts
-
-    ✔ View posts
-
-    ✔ View post comments
 
   Edit user properties
 
